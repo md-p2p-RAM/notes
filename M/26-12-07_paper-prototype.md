@@ -99,3 +99,11 @@ flowchart TD
     D -->|moment is over| E
     E -.-> A
 ```
+
+<!-- nav:footer -->
+
+---
+
+↑ [Home](../README.md) · [M](README.md)
+
+<!-- /nav:footer -->

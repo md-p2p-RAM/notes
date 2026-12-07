@@ -18,6 +18,7 @@ Start a new note as `yy-mm-dd_topic.md` in this folder; images go in `M/img/`.
 - [Talking to robots](26-11-17_talking-to-robots.md)
 - [Working project definition v0.1](26-11-17_working-project-definition.md)
 - [Snapchat, game design](26-11-24_snapchat-game-design.md)
+- [Paper prototype](26-12-07_paper-prototype.md)
 <!-- /nav:index -->
 
 <!-- nav:footer -->

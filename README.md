@@ -75,6 +75,7 @@ Updated automatically after every push. Each note also ends with "Linked from", 
 - [Talking to robots](M/26-11-17_talking-to-robots.md)
 - [Working project definition v0.1](M/26-11-17_working-project-definition.md)
 - [Snapchat, game design](M/26-11-24_snapchat-game-design.md)
+- [Paper prototype](M/26-12-07_paper-prototype.md)
 
 **[R/](R/README.md)**
 
